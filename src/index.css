@@ -1,0 +1,166 @@
+/* Global Color Scheme Variables */
+:root {
+  --main-bg: #050B16;
+  --navbar-bg: rgba(5, 11, 22, 0.85);
+  --primary-cyan: #00E5FF;
+  --primary-gold: #FFD700;
+  --primary-red: #C1121F;
+  --text-normal: #E8E8E8;
+  --text-muted: #B8C7D9;
+  --card-bg: rgba(0, 0, 0, 0.45);
+  --card-border: rgba(0, 229, 255, 0.35);
+  --glow-cyan: #00FFFF;
+  --accent-orange: #FF5722;
+  --accent-red: #FF3D3D;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--main-bg);
+  color: var(--text-normal);
+  overflow-x: hidden;
+}
+
+/* Main Background */
+.hero, .about-section, .work-section, .resume-section, .contact-section {
+  position: relative;
+  background: var(--main-bg);
+  overflow: hidden;
+}
+
+/* Section Titles - Gold */
+.section-title {
+  font-family: 'Orbitron', monospace;
+  font-size: 3rem;
+  letter-spacing: 2px;
+  color: var(--primary-gold);
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.title-line {
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary-cyan), var(--primary-gold), var(--primary-red));
+  margin: 20px auto 50px;
+  border-radius: 3px;
+}
+
+/* Glass Card Effect */
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--card-border);
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+
+.glass-card:hover {
+  border-color: var(--primary-cyan);
+  box-shadow: 0 0 20px rgba(0, 229, 255, 0.2);
+}
+
+/* Buttons - Red Background */
+.neon-btn {
+  background: var(--primary-red);
+  border: none;
+  color: #FFFFFF;
+  padding: 12px 30px;
+  font-family: 'Orbitron', monospace;
+  font-weight: bold;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.neon-btn:hover {
+  background: var(--glow-cyan);
+  color: #000;
+  box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+  transform: translateY(-3px);
+}
+
+.neon-btn:active {
+  transform: translateY(0px);
+}
+
+.neon-btn.outline {
+  background: transparent;
+  border: 2px solid var(--primary-red);
+  color: var(--primary-red);
+}
+
+.neon-btn.outline:hover {
+  background: var(--glow-cyan);
+  border-color: var(--glow-cyan);
+  color: #000;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--main-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, var(--primary-cyan), var(--primary-gold));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--glow-cyan);
+}
+
+/* WebGL Background Override */
+.webgl-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  opacity: 0.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 2rem;
+  }
+}
+
+/* NEW: Scrolling and viewport fixes */
+body {
+  overflow-y: auto !important;
+  min-height: 100vh;
+  height: auto;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure all sections are scrollable */
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Fix for 100vh on mobile browsers */
+@supports (-webkit-touch-callout: none) {
+  .hero, .about-section, .work-section, .resume-section, .contact-section {
+    min-height: -webkit-fill-available;
+  }
+}

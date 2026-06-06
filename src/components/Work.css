@@ -1,0 +1,123 @@
+.work-section {
+  min-height: 100vh;
+  padding: 100px 5% 80px;
+  position: relative;
+}
+
+.work-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+.work-subtitle {
+  text-align: center;
+  color: var(--text-muted);
+  margin-bottom: 50px;
+  font-size: 1.2rem;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.project-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+  padding: 30px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  border-color: var(--primary-cyan);
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0, 229, 255, 0.1);
+}
+
+/* Project Title - #00E5FF */
+.project-title {
+  font-family: 'Orbitron', monospace;
+  font-size: 1.5rem;
+  color: var(--primary-cyan);
+  margin-bottom: 10px;
+}
+
+.project-category {
+  color: var(--primary-gold);
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 5px 10px;
+  background: rgba(255, 215, 0, 0.1);
+  border-radius: 5px;
+}
+
+/* Project Description - #D9D9D9 */
+.project-description {
+  color: #D9D9D9;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tech-tag {
+  padding: 5px 10px;
+  background: rgba(0, 229, 255, 0.1);
+  border-radius: 5px;
+  font-size: 0.8rem;
+  color: var(--primary-cyan);
+}
+
+/* Project Button - #C1121F */
+.project-btn {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary-red);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Orbitron', monospace;
+}
+
+.project-btn:hover {
+  background: var(--glow-cyan);
+  color: #000;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0, 255, 255, 0.3);
+}
+
+.project-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .project-title {
+    font-size: 1.2rem;
+  }
+}

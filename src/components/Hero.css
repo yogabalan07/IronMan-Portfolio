@@ -1,0 +1,118 @@
+.hero {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 11, 22, 0.7);
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 120px 5% 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.hero-greeting {
+  font-family: 'Orbitron', monospace;
+  color: var(--primary-cyan);
+  font-size: 0.9rem;
+  letter-spacing: 3px;
+}
+
+/* Name - #00E5FF */
+.hero-name {
+  font-family: 'Orbitron', monospace;
+  font-size: 3.5rem;
+  margin: 20px 0;
+  color: var(--primary-cyan);
+  text-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+  letter-spacing: 2px;
+}
+
+/* Role - #FFFFFF */
+.hero-role {
+  font-family: 'Orbitron', monospace;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+}
+
+/* Paragraph - #E8E8E8 */
+.hero-description {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 30px;
+  color: var(--text-normal);
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 40px;
+}
+
+.stat-number {
+  display: block;
+  font-family: 'Orbitron', monospace;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--primary-cyan);
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: 10px;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+
+.floating {
+  animation: float 3s ease-in-out infinite;
+}
+
+@media (max-width: 968px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .hero-name {
+    font-size: 2rem;
+  }
+  
+  .hero-role {
+    font-size: 1rem;
+  }
+  
+  .hero-buttons {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}

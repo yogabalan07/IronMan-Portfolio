@@ -1,0 +1,119 @@
+.about-section {
+  min-height: 100vh;
+  padding: 100px 5% 80px;
+  position: relative;
+}
+
+.about-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+}
+
+/* About Heading - #FFD700 */
+.about-heading {
+  font-family: 'Orbitron', monospace;
+  font-size: 2rem;
+  color: var(--primary-gold);
+  margin-bottom: 20px;
+}
+
+.highlight {
+  color: var(--primary-cyan);
+}
+
+.about-text p {
+  color: var(--text-normal);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.about-text, .skills-section {
+  padding: 30px;
+}
+
+.personal-info {
+  margin-top: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.info-item {
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 8px;
+  border-left: 3px solid var(--primary-cyan);
+}
+
+.info-label {
+  font-weight: bold;
+  color: var(--primary-gold);
+  margin-right: 10px;
+}
+
+/* Skills Title - #E6FFFF */
+.skills-title {
+  font-family: 'Orbitron', monospace;
+  font-size: 1.8rem;
+  color: #E6FFFF;
+  margin-bottom: 30px;
+}
+
+.skill-item {
+  margin-bottom: 25px;
+}
+
+.skill-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--text-normal);
+}
+
+.skill-name {
+  flex: 1;
+  font-family: 'Rajdhani', monospace;
+  font-weight: bold;
+}
+
+.skill-percent {
+  color: var(--primary-cyan);
+}
+
+/* Skill Bar - Gold ? Orange ? Red Gradient */
+.skill-bar {
+  height: 8px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-gold), #FF5722, #FF3D3D);
+  border-radius: 4px;
+  position: relative;
+}
+
+@media (max-width: 968px) {
+  .about-content {
+    grid-template-columns: 1fr;
+  }
+  
+  .about-heading {
+    font-size: 1.5rem;
+  }
+  
+  .personal-info {
+    grid-template-columns: 1fr;
+  }
+}
