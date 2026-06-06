@@ -48,14 +48,51 @@
   height: 300px;
 }
 
+/* NEW: App container and scrolling fixes */
+.app-container {
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.main-content {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* Ensure each section takes appropriate height */
+.hero, .about-section, .work-section, .resume-section, .contact-section {
+  width: 100%;
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 /* Responsive design */
 @media (max-width: 768px) {
   .hero-content {
     flex-direction: column;
     padding: 20px;
   }
-  
+
   .st-title {
     font-size: 2rem;
+  }
+  
+  /* NEW: Mobile fixes */
+  .hero, .about-section, .work-section, .resume-section, .contact-section {
+    min-height: auto;
+    padding: 80px 20px;
+  }
+  
+  .main-content {
+    padding-bottom: 0;
   }
 }

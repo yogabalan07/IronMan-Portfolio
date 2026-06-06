@@ -24,14 +24,16 @@ function App() {
   }
 
   return (
-    <>
+    <div className="app-container">
       <FluidCursor />
-      <Hero />
-      <About />
-      <Work />
-      <Resume />
-      <Contact />
-    </>
+      <main className="main-content">
+        <Hero />
+        <About />
+        <Work />
+        <Resume />
+        <Contact />
+      </main>
+    </div>
   )
 }
 

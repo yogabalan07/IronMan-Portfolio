@@ -139,3 +139,28 @@ body {
     font-size: 2rem;
   }
 }
+
+/* NEW: Scrolling and viewport fixes */
+body {
+  overflow-y: auto !important;
+  min-height: 100vh;
+  height: auto;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Ensure all sections are scrollable */
+* {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Fix for 100vh on mobile browsers */
+@supports (-webkit-touch-callout: none) {
+  .hero, .about-section, .work-section, .resume-section, .contact-section {
+    min-height: -webkit-fill-available;
+  }
+}
